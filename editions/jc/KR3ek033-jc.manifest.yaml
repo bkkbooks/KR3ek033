@@ -1,0 +1,224 @@
+canonical_identifier: bkk:krp/KR3ek033/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ek033/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 痰癧法門
+  identifiers:
+    krp: KR3ek033
+  tags:
+    kr-categories: KR3ek
+    tls-dates: dat02200
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ek033.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ek033_000-jc.yaml, hash: 'sha256:0e3516d2de77e836c9cfdb1cd9053d6c0128811767d12fe729a7fd436d9088d7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ek033_000-jc.markers.yaml, hash: 'sha256:4269b5ad499cc255d70463f9f843cadbb6d156aca781b62af6a8068c0756bf37'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 407
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 476
+  label: 痰癧總論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d4.h1s1
+    span:
+    - body
+    - 476
+    - 1024
+  label: 痰癧鑑別法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d5.h1s1
+    span:
+    - body
+    - 1024
+    - 1601
+  label: 外治法門
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d6.h1s1
+    span:
+    - body
+    - 1601
+    - 2201
+  label: 內治法門
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d6d4
+    span:
+    - body
+    - 1710
+    - 1745
+  label: 風痰主治方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d6d5
+    span:
+    - body
+    - 1745
+    - 1781
+  label: 熱痰主治方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d6d6
+    span:
+    - body
+    - 1781
+    - 1821
+  label: 氣痰主治方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d6d7
+    span:
+    - body
+    - 1821
+    - 1862
+  label: 瘰癧主治方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d6d8
+    span:
+    - body
+    - 1862
+    - 1904
+  label: 筋癧主治方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d6d9
+    span:
+    - body
+    - 1904
+    - 1984
+  label: 痰癧主治方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d6d10
+    span:
+    - body
+    - 1984
+    - 2201
+  label: 瘰癧消核丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d7.h1s1
+    span:
+    - body
+    - 2201
+    - 2653
+  label: 禁用須知燈火
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d8.h1s1
+    span:
+    - body
+    - 2653
+    - 2887
+  label: 禁戒須知
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d8d2
+    span:
+    - body
+    - 2657
+    - 2723
+  label: 飲食類
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d8d3
+    span:
+    - body
+    - 2723
+    - 2887
+  label: 服藥類
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d9.h1s1
+    span:
+    - body
+    - 2887
+    - 2988
+  label: 宜食物品
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d10.h1s1
+    span:
+    - body
+    - 2988
+    - 5467
+  label: 痰癧醫案
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d10d18
+    span:
+    - body
+    - 4316
+    - 4921
+  label: 附楊梅驗方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek033_jc_000-d10d19
+    span:
+    - body
+    - 4921
+    - 5467
+  label: 附喉蛾捷訣
+  type: section
+  level: 2
+hash: sha256:86842652eddca9a2bcf91149c6b86bf5711b47009e261def1f32d0ad18f3ed27
