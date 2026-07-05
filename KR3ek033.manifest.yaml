@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ek033_000.yaml, hash: 'sha256:6cbe229e57c7817df40f4ab636a64db405efde50252728c8a8ea383d7d1cbcba'}
+  - {seq: 0, filename: KR3ek033_000.yaml, hash: 'sha256:0e3516d2de77e836c9cfdb1cd9053d6c0128811767d12fe729a7fd436d9088d7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ek033_000.markers.yaml, hash: 'sha256:2075112620f6c0028ba7207b018cdd54ce24254144e2b712fa8d95f15a6e4d68'}
+  - {seq: 0, role: markers, filename: assets/KR3ek033_000.markers.yaml, hash: 'sha256:971d0da4772f72a7b5061074910c82a6dfcf9127840cec4aeac68e778f4331fa'}
 table_of_contents:
 - ref:
     seq: 0
@@ -221,7 +221,4 @@ table_of_contents:
   label: 附喉蛾捷訣
   type: section
   level: 2
-hash: sha256:e32e3a65a84854d6e37d52a3612960a17efc958d65e4b1b1883ae695f8d91c66
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:28d39643df3475967a312e173d766a59f2f443a8d5a148b5a7816320fbdc2c91
