@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ek033/v1
 canonical_location: https://kanripo.org/bkk/KR3ek033/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 痰癧法門
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ek033_000.yaml, hash: 'sha256:0e3516d2de77e836c9cfdb1cd9053d6c0128811767d12fe729a7fd436d9088d7'}
+  - {seq: 0, filename: KR3ek033_000.yaml, hash: 'sha256:2afe93643ba89dadf3ce5fe567b641b9efee60390fe1f913fa26c0bbb64e2495'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ek033_000.markers.yaml, hash: 'sha256:971d0da4772f72a7b5061074910c82a6dfcf9127840cec4aeac68e778f4331fa'}
+  - {seq: 0, role: markers, filename: assets/KR3ek033_000.markers.yaml, hash: 'sha256:6ae010d718bd3ceb7e03799992d2309e73ba15c87055a25db04bde48ffc295c8'}
 table_of_contents:
 - ref:
     seq: 0
@@ -221,4 +221,7 @@ table_of_contents:
   label: 附喉蛾捷訣
   type: section
   level: 2
-hash: sha256:28d39643df3475967a312e173d766a59f2f443a8d5a148b5a7816320fbdc2c91
+hash: sha256:93b2cbfabebde045af77545dcc938e9f51eace90ed345d7cdcbe75bf4bf3194f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
