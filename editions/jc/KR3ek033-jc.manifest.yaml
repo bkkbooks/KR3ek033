@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ek033_000-jc.yaml, hash: 'sha256:0e3516d2de77e836c9cfdb1cd9053d6c0128811767d12fe729a7fd436d9088d7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ek033_000-jc.markers.yaml, hash: 'sha256:4269b5ad499cc255d70463f9f843cadbb6d156aca781b62af6a8068c0756bf37'}
+  - {seq: 0, role: markers, filename: assets/KR3ek033_000-jc.markers.yaml, hash: 'sha256:1efcfaca9db105c10fb247d8a3ec0914217a20c4930866cdc85d2c2b26892676'}
 table_of_contents:
 - ref:
     seq: 0
@@ -221,4 +221,4 @@ table_of_contents:
   label: 附喉蛾捷訣
   type: section
   level: 2
-hash: sha256:86842652eddca9a2bcf91149c6b86bf5711b47009e261def1f32d0ad18f3ed27
+hash: sha256:f93989ea6382f2e45b413467eb1df0d54d876e145ac13c02c2a41cfe13beb856
